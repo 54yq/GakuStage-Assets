@@ -1,20 +1,17 @@
 # GakuStage-Assets
 
-这是 [GakuStage](https://github.com/54yq/GakuStage) 的独立内置 Live 演出资源与封面附属仓库。
+这里提供 GakuStage 的内置 Live 演出资源和舞台封面。先安装同版本的主插件极简实例，再按需选一组资源包。[GakuStage v1.1.5](https://github.com/54yq/GakuStage/releases/tag/v1.1.5)
 
-为了保持主插件包精简轻量（~10 MB），离线预编译的内置 3D Live 摄影演出产物与舞台封面图均独立托管在本仓库的 [Releases](https://github.com/54yq/GakuStage-Assets/releases) 中，按需下载使用。
+## v1.1.5 资源包
 
-## 📦 资源包说明（每个包均默认包含对应封面图）
+| 资源包 | 内容 |
+| --- | --- |
+| `assets-full` | 全量曲库及舞台封面，包含下列两组内容 |
+| `assets-all-live` | 全员 Live 演出资源及对应封面 |
+| `assets-solo-unit` | 个人曲、小队曲和其他内置舞台的演出资源及对应封面 |
 
-| 资源包 | 内容 | 适用人群 |
-| --- | --- | --- |
-| `GakuStage-v1.0.12-assets-full.7z` | 全部内置 Live 演出产物 + 全部封面图 | 一步到位，想要完整曲库 |
-| `GakuStage-v1.0.12-assets-all-live.7z` | 全员 Live 舞台演出产物 + 对应封面图 | 只需要全员曲舞台 |
-| `GakuStage-v1.0.12-assets-solo-unit.7z` | 角色个人曲与小队曲演出产物 + 对应封面图 | 只需要个人曲/小队曲舞台 |
+## 安装
 
-## 🚀 安装方式
-
-1. 确保已安装主仓库 [GakuStage](https://github.com/54yq/GakuStage/releases) 的基础包。
-2. 从本仓库 [Releases](https://github.com/54yq/GakuStage-Assets/releases) 下载需要的 `.7z` 资源包。
-3. 将压缩包内的 `GakuStage.Assets/` 和 `GakuStage.UI/` **直接解压覆盖到游戏的 `GakuLoader/plugins/` 目录**。
-4. 在游戏内打开 GakuStage 面板（或点右上角刷新按钮），对应舞台即变为「已就绪」。
+1. 退出游戏并安装主仓库的 `GakuStage-v1.1.5-minimal.zip`。
+2. 下载选定资源包。分卷包需将全部分卷放在同一目录，用 7-Zip 打开 `.001`。[GakuStage-Assets v1.1.5](https://github.com/54yq/GakuStage-Assets/releases/tag/v1.1.5)
+3. 将包内的 `GakuStage.Assets/` 和 `GakuStage.UI/` 解压到游戏的 `GakuLoader/plugins/`。部分原生依赖由游戏本地 Octo 缓存提供。
